@@ -1,4 +1,4 @@
-## 회원가입
+## ID 중복 확인
 
 | 메소드 | 경로            | 설명     |
 | ------ | --------------- | -------- |
@@ -17,11 +17,6 @@
 ```json
 {
      "id": "test123",
-     "is_valid": "True", 
-     "password": "aa1234",
-     "password_check": "aa1234",
-     "name": "홍길동",
-     "email": "test123@gmail.com"
 }
 ```
 
