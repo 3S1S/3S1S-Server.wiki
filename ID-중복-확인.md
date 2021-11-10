@@ -24,7 +24,7 @@
 "message": "생성 가능한 ID입니다.",
 "is_valid": true
 
-"status": 201,
+"status": 200,
 ```
 
 #### ID 중복
