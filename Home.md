@@ -1,6 +1,6 @@
 Welcome to the GREENLINK-Server wiki!
 
-Base URL :
+Base URL : http://ec2-3-34-73-102.ap-northeast-2.compute.amazonaws.com/
 
 ## API 명세서
 ### 회원
