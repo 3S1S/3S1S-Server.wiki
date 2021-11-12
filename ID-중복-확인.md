@@ -22,7 +22,6 @@
 ```json
 {
     "message": "생성 가능한 ID입니다.",
-    "is_valid": true,
     "checked_id": "test_id"
 },
 
@@ -33,7 +32,7 @@
 ```json
 {
     "message": "ID를 입력하세요.",
-    "is_valid": false
+    "checked_id": ""
 },
 
 "status": 210
@@ -43,7 +42,7 @@
 ```json
 {
     "message": "동일한 ID가 존재합니다.",
-    "is_valid": false
+    "checked_id": ""
 },
 
 "status": 210
