@@ -19,7 +19,6 @@
 | id   | 검사할 아이디| 
 
 ### 응답 성공
-#### 회원가입
 ```json
 "message": "생성 가능한 ID입니다.",
 "is_valid": true
@@ -27,12 +26,20 @@
 "status": 200,
 ```
 
+#### 항목 미입력
+```json
+"message": "ID를 입력하세요.",
+"is_valid": false
+
+"status": 210
+```
+
 #### ID 중복
 ```json
 "message": "동일한 ID가 존재합니다.",
 "is_valid": false
 
-"status": 400
+"status": 210
 ```
 
 
