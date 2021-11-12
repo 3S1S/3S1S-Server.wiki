@@ -32,11 +32,11 @@
             "state": 0,
             "start_date": "2021-11-10",
             "end_date": "2021-11-15",
+            "d-day": "D - 1",
             "participants": [
                 "test_user1",
                 "test_user2"
-            ],
-            "d-day": "D - 1"
+            ]
         },
         {
             "id": 2,
@@ -47,10 +47,10 @@
             "state": 0,
             "start_date": "2021-11-12",
             "end_date": "2021-11-16",
+            "d-day": "D - Day",
             "participants": [
                 "test_user2",
-            ],
-            "d-day": "D - Day"
+            ]
         }
     ]
 },
