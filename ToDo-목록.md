@@ -31,7 +31,11 @@
             "description": "프로젝트 진행을 위한 초기설정",
             "state": 0,
             "start_date": "2021-11-10",
-            "end_date": "2021-11-15"
+            "end_date": "2021-11-15",
+            "participant": [
+                "test_user1",
+                "test_user2"
+            ]
         },
         {
             "id": 2,
@@ -41,7 +45,10 @@
             "description": "회원가입 UI 설계",
             "state": 0,
             "start_date": "2021-11-12",
-            "end_date": "2021-11-16"
+            "end_date": "2021-11-16",
+            "participant": [
+                "test_user2",
+            ]
         }
     ]
 },
