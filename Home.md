@@ -15,8 +15,6 @@ Base URL : http://ec2-3-34-73-102.ap-northeast-2.compute.amazonaws.com/
 ### 초대 알림
 - [/notifications - 초대 알림 생성](https://github.com/3S1S/3S1S-Server/wiki/초대-알림-생성)
 - [/notifications - 초대 알림 목록](https://github.com/3S1S/3S1S-Server/wiki/초대-알림-목록)
-
-### 알림 수락 / 거절 
 - [/notifications/response - 알림 수락/거절](https://github.com/3S1S/3S1S-Server/wiki/알림-수락-거절)
 
 ### 팀 멤버
