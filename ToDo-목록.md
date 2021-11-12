@@ -35,7 +35,8 @@
             "participants": [
                 "test_user1",
                 "test_user2"
-            ]
+            ],
+            "d-day": "D - 1"
         },
         {
             "id": 2,
@@ -48,7 +49,8 @@
             "end_date": "2021-11-16",
             "participants": [
                 "test_user2",
-            ]
+            ],
+            "d-day": "D - Day"
         }
     ]
 },
