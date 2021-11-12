@@ -20,24 +20,31 @@
 
 ### 응답 성공
 ```json
-"message": "생성 가능한 ID입니다.",
-"is_valid": true
+{
+    "message": "생성 가능한 ID입니다.",
+    "is_valid": true,
+    "checked_id": "test_id"
+},
 
 "status": 200,
 ```
 
 #### 항목 미입력
 ```json
-"message": "ID를 입력하세요.",
-"is_valid": false
+{
+    "message": "ID를 입력하세요.",
+    "is_valid": false
+},
 
 "status": 210
 ```
 
 #### ID 중복
 ```json
-"message": "동일한 ID가 존재합니다.",
-"is_valid": false
+{
+    "message": "동일한 ID가 존재합니다.",
+    "is_valid": false
+},
 
 "status": 210
 ```
