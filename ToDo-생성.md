@@ -18,11 +18,11 @@
 {
     "project": 1,
     "writer" : "test_user1",
-    "title":"초기 설정",
-    "description":"프로젝트 진행을 위한 초기 설정",
-    "start_date":"2021-11-10",
-    "end_date":"2021-11-12",
-    "participants":["test_user1", "test_user2"]
+    "title": "초기 설정",
+    "description": "프로젝트 진행을 위한 초기 설정",
+    "start_date": "2021-11-10",
+    "end_date": "2021-11-12",
+    "participants": ["test_user1", "test_user2"]
 }
 ```
 
