@@ -17,6 +17,7 @@
 | KEY | VALUE | 
 | ------ | --------------- | 
 | project   | 조회할 ToDo의 프로젝트 id| 
+| state   | 조회할 ToDo의 상태 id| 
 
 ### 응답 성공
 ```json
