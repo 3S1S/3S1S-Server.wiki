@@ -11,6 +11,7 @@ Base URL : http://ec2-3-34-73-102.ap-northeast-2.compute.amazonaws.com/
 ### 프로젝트
 - [/projects - 프로젝트 생성](https://github.com/3S1S/3S1S-Server/wiki/프로젝트-생성)
 - [/projects - 프로젝트 목록](https://github.com/3S1S/3S1S-Server/wiki/프로젝트-목록)
+- [/projects/{project_id} - 프로젝트 세부사항](https://github.com/3S1S/3S1S-Server/wiki/프로젝트-세부사항)
 - [/projects/{project_id} - 프로젝트 삭제](https://github.com/3S1S/3S1S-Server/wiki/프로젝트-삭제)
 
 ### 초대 알림
