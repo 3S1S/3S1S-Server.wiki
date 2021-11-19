@@ -1,4 +1,4 @@
-Welcome to the GREENLINK-Server wiki!
+Welcome to the 3S1S-Server wiki!
 
 Base URL : http://ec2-3-34-73-102.ap-northeast-2.compute.amazonaws.com/
 
