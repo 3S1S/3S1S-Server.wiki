@@ -12,6 +12,7 @@ Base URL : http://ec2-3-34-73-102.ap-northeast-2.compute.amazonaws.com/
 - [/projects - 프로젝트 생성](https://github.com/3S1S/3S1S-Server/wiki/프로젝트-생성)
 - [/projects - 프로젝트 목록](https://github.com/3S1S/3S1S-Server/wiki/프로젝트-목록)
 - [/projects/{project_id} - 프로젝트 상세조회](https://github.com/3S1S/3S1S-Server/wiki/프로젝트-상세조회)
+- [/projects/{project_id} - 프로젝트 수정](https://github.com/3S1S/3S1S-Server/wiki/프로젝트-수정)
 - [/projects/{project_id} - 프로젝트 삭제](https://github.com/3S1S/3S1S-Server/wiki/프로젝트-삭제)
 - [/projects/{project_id}/indeadline - 프로젝트 마감전 항목](https://github.com/3S1S/3S1S-Server/wiki/프로젝트-마감전-항목)
 - [/projects/{project_id}/mytodos - 프로젝트 내 나의 할일](https://github.com/3S1S/3S1S-Server/wiki/프로젝트-내-나의-할일)
