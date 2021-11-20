@@ -16,7 +16,7 @@
 
 | KEY | VALUE | 
 | ------ | --------------- | 
-| user   | test| 
+| user   | test (test를 포함한 user id 검색)| 
 | user   | 조회할 사람의 아이디 or 아이디의 일부분| 
 
 ### 응답 성공
