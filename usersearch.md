@@ -26,7 +26,7 @@
 ### 응답 성공
 ```json
 {
-    "test": [
+    "search_list": [
         {
             "id": "test1123",
             "name": "홍길동"
