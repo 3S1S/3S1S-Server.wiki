@@ -7,8 +7,7 @@ Base URL : http://ec2-3-34-73-102.ap-northeast-2.compute.amazonaws.com/
 - [/signup - 회원가입](https://github.com/3S1S/3S1S-Server/wiki/회원가입)
 - [/signin - 로그인](https://github.com/3S1S/3S1S-Server/wiki/로그인)
 - [/checkid - ID 중복 확인](https://github.com/3S1S/3S1S-Server/wiki/ID-중복-확인)
-
-### 내 정보
+- [/users/search - 사용자 검색](https://github.com/3S1S/3S1S-Server/wiki/usersearch)
 - [/mypage - 내정보 보기](https://github.com/3S1S/3S1S-Server/wiki/내정보)
 
 ### 프로젝트
@@ -23,7 +22,7 @@ Base URL : http://ec2-3-34-73-102.ap-northeast-2.compute.amazonaws.com/
 
 ### 팀 멤버
 - [/members - 팀 멤버 목록](https://github.com/3S1S/3S1S-Server/wiki/팀-멤버-목록)
-- [/users/search - 사용자 검색](https://github.com/3S1S/3S1S-Server/wiki/usersearch)
+- [/members/validcheck - 멤버-초대 유효 검사](https://github.com/3S1S/3S1S-Server/wiki/멤버-초대-유효-검사)
 
 ### 초대 알림
 - [/notifications - 초대 알림 생성](https://github.com/3S1S/3S1S-Server/wiki/초대-알림-생성)
