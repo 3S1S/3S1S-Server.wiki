@@ -17,13 +17,13 @@
 ```json
 {
     "todo_content": {
-        "title": "소프트웨어 공학",
-        "team": "삼성일식",
-        "description": "소프트웨어 공학 프로젝트",
-        "subject": "소프트웨어 공학",
-        "purpose": "교과 프로젝트",
-        "img_url": "",
-        "leader": "user1"
+        "project": 1,
+        "writer" : "test_user1",
+        "title": "초기 설정",
+        "description": "프로젝트 진행을 위한 초기 설정",
+        "start_date": "2021-11-10",
+        "end_date": "2021-11-12",
+        "participants": ["test_user1", "test_user2"]
     }
 },
 
