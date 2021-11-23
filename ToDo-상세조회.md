@@ -15,7 +15,8 @@
 #### 응답 성공
 
 ```json
-"todo_content": {
+{
+    "todo_content": {
         "id": 59,
         "project": 4,
         "writer": "kdsvip5",
@@ -28,6 +29,7 @@
             "kdsvip5",
             "test1123"
         ]
+    }
 },
 
 "status": 200
