@@ -22,7 +22,7 @@ Base URL : http://ec2-3-34-73-102.ap-northeast-2.compute.amazonaws.com/
 
 ### 팀 멤버
 - [/members - 팀 멤버 목록](https://github.com/3S1S/3S1S-Server/wiki/팀-멤버-목록)
-- [/members/checkmember - 멤버 초대 유효 검사](https://github.com/3S1S/3S1S-Server/wiki/멤버-초대-유효-검사)
+- [/members/checkvalid - 멤버 초대 유효 검사](https://github.com/3S1S/3S1S-Server/wiki/멤버-초대-유효-검사)
 
 ### 초대 알림
 - [/notifications - 초대 알림 생성](https://github.com/3S1S/3S1S-Server/wiki/초대-알림-생성)
