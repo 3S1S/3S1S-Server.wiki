@@ -15,16 +15,19 @@
 #### 응답 성공
 
 ```json
-{
-    "todo_content": {
-        "project": 1,
-        "writer" : "test_user1",
-        "title": "초기 설정",
-        "description": "프로젝트 진행을 위한 초기 설정",
-        "start_date": "2021-11-10",
-        "end_date": "2021-11-12",
-        "participants": ["test_user1", "test_user2"]
-    }
+"todo_content": {
+        "id": 59,
+        "project": 4,
+        "writer": "kdsvip5",
+        "title": "소공 1",
+        "description": "소공 1",
+        "state": 2,
+        "start_date": "2021-11-25",
+        "end_date": "2021-11-30",
+        "participants": [
+            "kdsvip5",
+            "test1123"
+        ]
 },
 
 "status": 200
