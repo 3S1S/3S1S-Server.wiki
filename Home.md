@@ -37,3 +37,7 @@ Base URL : http://ec2-3-34-73-102.ap-northeast-2.compute.amazonaws.com/
 
 ### 일정
 - [/schedules - 일정 생성](https://github.com/3S1S/3S1S-Server/wiki/일정-생성)
+- [/schedules - 일정 목록](https://github.com/3S1S/3S1S-Server/wiki/일정-목록)
+- [/schedules/{schedule_id} - 일정 상세조회](https://github.com/3S1S/3S1S-Server/wiki/일정-상세조회)
+- [/schedules/{schedule_id} - 일정 수정](https://github.com/3S1S/3S1S-Server/wiki/일정-수정)
+- [/schedules/{schedule_id} - 일정 삭제](https://github.com/3S1S/3S1S-Server/wiki/일정-삭제)
