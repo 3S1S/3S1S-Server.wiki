@@ -34,8 +34,14 @@
             "end_date": "2021-11-15",
             "d-day": "D - 1",
             "participants": [
-                "test_user1",
-                "test_user2"
+                {
+                    "id": "test_user1",
+                    "name": "홍길동"
+                },
+                {
+                    "id": "test_user2",
+                    "name": "김철수"
+                }
             ]
         },
         {
@@ -49,7 +55,10 @@
             "end_date": "2021-11-16",
             "d-day": "D - Day",
             "participants": [
-                "test_user2",
+                {
+                    "id": "test_user2",
+                    "name": "김철수"
+                }
             ]
         }
     ]
