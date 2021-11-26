@@ -16,8 +16,6 @@
 
 ```json
 {
-    "project": 1,
-    "writer" : "user123",
     "title": "초기 설정",
     "description": "프로젝트 진행을 위한 초기 설정_수정",
     "start_date": "2021-11-10",
