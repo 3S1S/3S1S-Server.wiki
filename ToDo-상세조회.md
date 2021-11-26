@@ -26,8 +26,16 @@
         "start_date": "2021-11-10",
         "end_date": "2021-11-12",
         "participants": [
-            "test_user1",
-            "test_user2"
+            {
+                "id": "test_user1",
+                "name": "홍길동"
+                "profile_url": "test_url"
+            },
+            {
+                "id": "test_user2",
+                "name": "김철수"
+                "profile_url": "test_url2"
+            }
         ]
     }
 },
