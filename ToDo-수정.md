@@ -27,10 +27,10 @@
 ### 응답 성공
 ```json
 {    
-    "message": "ToDo 생성 성공"
+    "message": "ToDo 수정 성공"
 },
 
-"status" : 201
+"status" : 200
 ```
 
 #### 필수항목 미입력
