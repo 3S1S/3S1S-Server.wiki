@@ -33,6 +33,8 @@ Base URL : http://ec2-3-34-73-102.ap-northeast-2.compute.amazonaws.com/
 - [/todos - ToDo 생성](https://github.com/3S1S/3S1S-Server/wiki/ToDo-생성)
 - [/todos - ToDo 목록](https://github.com/3S1S/3S1S-Server/wiki/ToDo-목록)
 - [/todos/{todo_id} - ToDo 상세조회](https://github.com/3S1S/3S1S-Server/wiki/ToDo-상세조회)
+- [/todos/{todo_id} - ToDo 수정](https://github.com/3S1S/3S1S-Server/wiki/ToDo-수정)
+- [/todos/{todo_id} - ToDo 삭제](https://github.com/3S1S/3S1S-Server/wiki/ToDo-삭제)
 - [/todos/change - ToDo 상태변경](https://github.com/3S1S/3S1S-Server/wiki/ToDo-상태변경)
 
 ### 일정
