@@ -7,7 +7,7 @@ Base URL : http://ec2-3-34-73-102.ap-northeast-2.compute.amazonaws.com/
 - [/signup - 회원가입](https://github.com/3S1S/3S1S-Server/wiki/회원가입)
 - [/signin - 로그인](https://github.com/3S1S/3S1S-Server/wiki/로그인)
 - [/checkid - ID 중복 확인](https://github.com/3S1S/3S1S-Server/wiki/ID-중복-확인)
-- [/users/search - 사용자 검색](https://github.com/3S1S/3S1S-Server/wiki/사용자-검색)
+- [/users/search - 사용자 검색](https://github.com/3S1S/3S1S-Server/wiki/usersearch)
 - [/users/findid - 아이디 찾기](https://github.com/3S1S/3S1S-Server/wiki/아이디-찾기)
 - [/users/changepw - 임시 비밀번호 발급](https://github.com/3S1S/3S1S-Server/wiki/임시-비밀번호-발급)
 - [/users/changepw - 비밀번호 변경](https://github.com/3S1S/3S1S-Server/wiki/비밀번호-변경)
