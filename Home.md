@@ -50,6 +50,12 @@ Base URL : http://ec2-3-34-73-102.ap-northeast-2.compute.amazonaws.com/
 - [/schedules/{schedule_id} - 일정 수정](https://github.com/3S1S/3S1S-Server/wiki/일정-수정)
 - [/schedules/{schedule_id} - 일정 삭제](https://github.com/3S1S/3S1S-Server/wiki/일정-삭제)
 
+### 댓글 
+- [/comments - 댓글 생성](https://github.com/3S1S/3S1S-Server/wiki/댓글-생성)
+- [/comments - 댓글 목록](https://github.com/3S1S/3S1S-Server/wiki/댓글-목록)
+- [/comments/{comments_id} - 댓글 수정](https://github.com/3S1S/3S1S-Server/wiki/댓글-수정)
+- [/comments/{comments_id} - 댓글 삭제](https://github.com/3S1S/3S1S-Server/wiki/댓글-삭제)
+
 ### 자료 
 - [/files - 자료 생성](https://github.com/3S1S/3S1S-Server/wiki/자료-생성)
 - [/files - 자료 목록](https://github.com/3S1S/3S1S-Server/wiki/자료-목록)
